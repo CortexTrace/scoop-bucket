@@ -1,21 +1,21 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CortexTrace/raadmap/releases/download/v0.1.0/raadmap_0.1.0_windows_amd64.zip",
+            "url": "https://github.com/CortexTrace/raadmap/releases/download/v0.1.1/raadmap_0.1.1_windows_amd64.zip",
             "bin": [
                 "raad.exe",
                 "raadmap.exe"
             ],
-            "hash": "189769a7c7ea8ba05b038f84af53415384b608c380c6d72afc2f6ab61aa27a08"
+            "hash": "5953ea9b54a4b77ccfff9325a17a253cb1f9078bbd13446f46cb0cb67eb2624a"
         },
         "arm64": {
-            "url": "https://github.com/CortexTrace/raadmap/releases/download/v0.1.0/raadmap_0.1.0_windows_arm64.zip",
+            "url": "https://github.com/CortexTrace/raadmap/releases/download/v0.1.1/raadmap_0.1.1_windows_arm64.zip",
             "bin": [
                 "raadmap.exe",
                 "raad.exe"
             ],
-            "hash": "c2df91792a7bbc1ed2ccf6bf8c2052a9559adf32c95f48bb9a558032df277bce"
+            "hash": "8212abf9648a6981ea460eae3c9e6771d1bb58da295b2a2d3644370ca2d8af12"
         }
     },
     "homepage": "https://github.com/CortexTrace/raadmap",
