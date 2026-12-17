@@ -1,0 +1,24 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/CortexTrace/raadmap/releases/download/v0.1.0/raadmap_0.1.0_windows_amd64.zip",
+            "bin": [
+                "raad.exe",
+                "raadmap.exe"
+            ],
+            "hash": "189769a7c7ea8ba05b038f84af53415384b608c380c6d72afc2f6ab61aa27a08"
+        },
+        "arm64": {
+            "url": "https://github.com/CortexTrace/raadmap/releases/download/v0.1.0/raadmap_0.1.0_windows_arm64.zip",
+            "bin": [
+                "raadmap.exe",
+                "raad.exe"
+            ],
+            "hash": "c2df91792a7bbc1ed2ccf6bf8c2052a9559adf32c95f48bb9a558032df277bce"
+        }
+    },
+    "homepage": "https://github.com/CortexTrace/raadmap",
+    "license": "Apache-2.0",
+    "description": "Network port and service scanner with its own fingerprint database"
+}
